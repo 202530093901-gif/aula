@@ -1,6 +1,6 @@
 
-const URL = "https://yzgrsszkievjzalcfnzc.supabase.co";
-const KEY = "sb_publishable_ECLRLkVa2R79loAMKvQjSw_c6E2So0v";
+const URL = https://yzgrsszkievjzalcfnzc.supabase.co
+const KEY = sb_publishable_ECLRLkVa2R79loAMKvQjSw_c6E2So0v
   
 // CADASTRAR PRODUTO NO SUPABASE
 document.getElementById("formProduto").addEventListener("submit", salvar);
